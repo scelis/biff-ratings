@@ -100,6 +100,26 @@
   },
   "ratings": [
     {
+      "episode": 284,
+      "date": "2026-10-19",
+      "media": "VisionQuest S1E2",
+      "ratings": {
+        "guy": "Strong Biff",
+        "john": "Biff",
+        "dan": "Biff"
+      }
+    },
+    {
+      "episode": 284,
+      "date": "2026-10-19",
+      "media": "VisionQuest S1E1",
+      "ratings": {
+        "guy": "Strong John Jr",
+        "john": "John Jr",
+        "dan": "Biff"
+      }
+    },
+    {
       "episode": 283,
       "date": "2026-10-12",
       "media": "Lanterns S1E8",
