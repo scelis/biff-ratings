@@ -100,6 +100,24 @@
   },
   "ratings": [
     {
+      "episode": 285,
+      "date": "2026-10-26",
+      "media": "VisionQuest S1E4",
+      "ratings": {
+        "guy": "Biff",
+        "john": "Biff"
+      }
+    },
+    {
+      "episode": 285,
+      "date": "2026-10-26",
+      "media": "VisionQuest S1E3",
+      "ratings": {
+        "guy": "Biff",
+        "john": "Biff"
+      }
+    },
+    {
       "episode": 284,
       "date": "2026-10-19",
       "media": "VisionQuest S1E2",
