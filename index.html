@@ -529,7 +529,11 @@
       };
 
       const n = episodes.length;
-      const initialMin = Math.max(0, n - DEFAULT_WINDOW);
+      // Pad each edge by half an episode so the first and last points are fully
+      // visible. These match the zoom limits, so we start scrolled fully right.
+      const xLimitMin = -0.5;
+      const xLimitMax = n - 0.5;
+      const initialMin = Math.max(xLimitMin, xLimitMax - DEFAULT_WINDOW);
 
       // Use {x, y} point format with a linear x-axis so zoom/pan work cleanly
       const datasets = [
@@ -640,7 +644,7 @@
             x: {
               type: "linear",
               min: initialMin,
-              max: n - 1,
+              max: xLimitMax,
               afterBuildTicks(scale) {
                 const range = scale.max - scale.min;
                 const step = tickStep(range);
@@ -707,7 +711,7 @@
             },
             zoom: {
               limits: {
-                x: { min: -0.5, max: n - 0.5, minRange: MIN_X_RANGE },
+                x: { min: xLimitMin, max: xLimitMax, minRange: MIN_X_RANGE },
               },
               pan: {
                 enabled: true,
