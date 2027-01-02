@@ -100,6 +100,24 @@
   },
   "ratings": [
     {
+      "episode": 286,
+      "date": "2026-11-02",
+      "media": "VisionQuest S1E6",
+      "ratings": {
+        "guy": "Strong Biff",
+        "john": "Strong Biff"
+      }
+    },
+    {
+      "episode": 286,
+      "date": "2026-11-02",
+      "media": "VisionQuest S1E5",
+      "ratings": {
+        "guy": "Light Biff",
+        "john": "John Jr"
+      }
+    },
+    {
       "episode": 285,
       "date": "2026-10-26",
       "media": "VisionQuest S1E4",
